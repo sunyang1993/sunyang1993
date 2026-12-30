@@ -6,6 +6,8 @@
 Building open-source developer workflows, self-hosted infrastructure playbooks, and visual engineering guides.
 
 [![Blog](https://img.shields.io/badge/Tech_Blog-sunyang1993.github.io-0ea5e9?style=flat-square&logo=astro&logoColor=white)](https://sunyang1993.github.io/)
+[![Services](https://img.shields.io/badge/Consulting_%26_Deploy-Services-f59e0b?style=flat-square)](https://sunyang1993.github.io/services/)
+[![RedCover Tool](https://img.shields.io/badge/Free_Tool-Red_Packet_Cover_Checker-ef4444?style=flat-square)](https://sunyang1993.github.io/tools/redcover/)
 [![Afdian](https://img.shields.io/badge/Sponsor_on-Afdian_%E7%88%B1%E5%8F%91%E7%94%B5-946ce6?style=flat-square)](https://ifdian.net/a/sunyangai)
 [![WeChat](https://img.shields.io/badge/WeChat-AI%E4%BB%B7%E5%80%BC%E5%86%85%E5%AE%B9%E6%9C%8D%E5%8A%A1-07c160?style=flat-square&logo=wechat&logoColor=white)](https://sunyang1993.github.io/)
 
@@ -28,6 +30,8 @@ Building open-source developer workflows, self-hosted infrastructure playbooks, 
 | [**ai-coding-starter-kit**](https://github.com/sunyang1993/ai-coding-starter-kit) | Production templates & scripts for AI Coding CLIs (Claude Code / Codex / Gemini), Self-Hosted PaaS, and Local LLM stacks | Shell · YAML · Markdown |
 | [**work-studio**](https://github.com/sunyang1993/work-studio) | 3D Digital Twin Command Center for AI Agents and Developer Workflows | Python · Three.js · SQLite |
 | [**sunyang1993.github.io**](https://github.com/sunyang1993/sunyang1993.github.io) | Personal engineering blog with 35+ deep-dive tutorials and custom Retina dark-mode architecture diagrams | Astro · Fuwari · TypeScript |
+| [**RedCover Checker**](https://sunyang1993.github.io/tools/redcover/) | Free 1:1 live preview & pre-flight compliance checker for WeChat Red Packet Covers | Svelte · Astro · Canvas |
+| [**Deployment & AI Services**](https://sunyang1993.github.io/services/) | Private self-hosted infra deployment (Coolify / Dokploy / Local LLM) & AI workflow setup | Consulting · DevOps |
 
 ---
 
@@ -46,5 +50,7 @@ Building open-source developer workflows, self-hosted infrastructure playbooks, 
 If my open-source notes, scripts, or architecture diagrams saved you time, you can support my work or grab the curated 2026 cheatsheet bundle on **Afdian (爱发电)**:
 
 - **Afdian Creator Page**: https://ifdian.net/a/sunyangai
+- **Consulting & Private Deployment**: https://sunyang1993.github.io/services/
+- **Free Red Packet Cover Tool**: https://sunyang1993.github.io/tools/redcover/
 - **Personal Tech Blog**: https://sunyang1993.github.io/
 - **WeChat Official Account**: `AI价值内容服务`
