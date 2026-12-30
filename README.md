@@ -25,6 +25,7 @@ Building open-source developer workflows, self-hosted infrastructure playbooks, 
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**ai-coding-starter-kit**](https://github.com/sunyang1993/ai-coding-starter-kit) | Production templates & scripts for AI Coding CLIs (Claude Code / Codex / Gemini), Self-Hosted PaaS, and Local LLM stacks | Shell · YAML · Markdown |
 | [**work-studio**](https://github.com/sunyang1993/work-studio) | 3D Digital Twin Command Center for AI Agents and Developer Workflows | Python · Three.js · SQLite |
 | [**sunyang1993.github.io**](https://github.com/sunyang1993/sunyang1993.github.io) | Personal engineering blog with 35+ deep-dive tutorials and custom Retina dark-mode architecture diagrams | Astro · Fuwari · TypeScript |
 
