@@ -49,8 +49,7 @@
 
 - **咨询与私有化部署**：[服务介绍](https://sunyang1993.github.io/services/)
 - **公众号**：`AI价值内容服务`
+- **邮箱**：[15821993652@163.com](mailto:15821993652@163.com)
 - **支持我**：[爱发电](https://ifdian.net/a/sunyangai)
-<!-- 邮箱：填好后去掉注释 -->
-<!-- - **邮箱**：you@example.com -->
-<!-- 公众号二维码：传到 assets/ 后去掉注释 -->
-<!-- <img src="assets/wechat-qr.png" alt="公众号二维码" width="160"> -->
+
+<img src="assets/wechat-qr.png" alt="公众号「AI价值内容服务」二维码" width="160">
